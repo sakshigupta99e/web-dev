@@ -1,0 +1,12 @@
+/* Write your code here: */
+h1,h2 
+{color: blueviolet;}
+
+/*.box>p{color: firebrick;}*/
+.box>.done{color: rgba(12, 194, 18, 0.97);}
+
+.list{color: blue;}
+
+.box .list{color: turquoise;}
+
+body>p{color: rgb(216, 28, 191);}
